@@ -1762,5 +1762,47 @@
         "count": 200
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "total": 30961,
+    "formats": [
+      {
+        "ext": ".exe",
+        "count": 13841
+      },
+      {
+        "ext": ".rpm",
+        "count": 4032
+      },
+      {
+        "ext": ".msi",
+        "count": 3375
+      },
+      {
+        "ext": ".appimage",
+        "count": 2331
+      },
+      {
+        "ext": ".dmg",
+        "count": 2217
+      },
+      {
+        "ext": ".deb",
+        "count": 2028
+      },
+      {
+        "ext": ".gz",
+        "count": 1768
+      },
+      {
+        "ext": ".flatpak",
+        "count": 1165
+      },
+      {
+        "ext": ".json",
+        "count": 204
+      }
+    ]
   }
 ]
